@@ -35,6 +35,27 @@
             transform: scale(1.05);
         }
         
+        .gallery-item img.zoom-img-1 {
+            transform: scale(1.26);
+        }
+        .gallery-item:hover img.zoom-img-1 {
+            transform: scale(1.32);
+        }
+        
+        .gallery-item img.zoom-img-2 {
+            transform: scale(1.35);
+        }
+        .gallery-item:hover img.zoom-img-2 {
+            transform: scale(1.42);
+        }
+        
+        .gallery-item img.zoom-img-3 {
+            transform: scale(1.65);
+        }
+        .gallery-item:hover img.zoom-img-3 {
+            transform: scale(1.72);
+        }
+        
         @media (max-width: 1200px) {
             .gallery-grid {
                 gap: 1.5rem;
@@ -118,13 +139,13 @@
                 
                 <div class="gallery-grid">
                     <div class="gallery-item">
-                        <img src="assets/images/gallery-img-1.png" alt="Botanical Linocut Print">
+                        <img src="assets/images/gallery-img-1.png" class="zoom-img-1" alt="Botanical Linocut Print">
                     </div>
                     <div class="gallery-item">
-                        <img src="assets/images/gallery-img-2.png" alt="Mountain Landscape Woodcut">
+                        <img src="assets/images/gallery-img-2.png" class="zoom-img-2" alt="Mountain Landscape Woodcut">
                     </div>
                     <div class="gallery-item">
-                        <img src="assets/images/gallery-img-3.png" alt="Vintage Owl Etching">
+                        <img src="assets/images/gallery-img-3.png" class="zoom-img-3" alt="Vintage Owl Etching">
                     </div>
                     <div class="gallery-item">
                         <img src="assets/images/gallery-img-4.png" alt="Abstract Screen Print">
@@ -154,8 +175,8 @@
         <section class="py-section bg-sec">
             <div class="container reveal">
                 <div class="featured-artist-split">
-                    <div class="featured-artist-image">
-                        <img src="assets/images/featured-artist.png" alt="Featured Artist Woodcut" style="border-radius: 8px; width: 100%; object-fit: cover; object-position: center; box-shadow: var(--shadow-hover);">
+                    <div class="featured-artist-image" style="border-radius: 8px; box-shadow: var(--shadow-hover); overflow: hidden;">
+                        <img src="assets/images/featured-artist.png" alt="Featured Artist Woodcut" style="width: 100%; object-fit: cover; object-position: center; transform: scale(1.12);">
                     </div>
                     <div class="featured-artist-text">
                         <h2>Featured Artist: Elena Rostova</h2>

@@ -136,12 +136,14 @@
         .tools-showcase {
             display: grid;
             grid-template-columns: 1fr 1fr;
-            gap: 0;
+            gap: 2rem;
         }
         .tool-item {
             position: relative;
             height: 400px;
             overflow: hidden;
+            border-radius: 12px;
+            box-shadow: var(--shadow-md);
         }
         .tool-item img {
             width: 100%;
@@ -400,8 +402,8 @@
         </section>
 
         <!-- Section 5: Printmaking Tools Showcase -->
-        <section>
-            <div class="tools-showcase">
+        <section class="py-section">
+            <div class="container tools-showcase">
                 <div class="tool-item">
                     <img src="https://images.unsplash.com/photo-1506806732259-39c2d0268443?auto=format&fit=crop&q=80&w=900" alt="Carving Tools">
                     <div class="tool-content">
